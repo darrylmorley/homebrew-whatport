@@ -1,6 +1,6 @@
 cask "whatport" do
-  version "1.12.0"
-  sha256 "bdbf208d316e23c9355fb864302e2c7961caed2685c66242c1cd3c268486459e"
+  version "1.13.0"
+  sha256 "4821876439894f48217ef689c943f2813ae0ab8bf998d6ad5b0182099f70c17a"
 
   url "https://github.com/darrylmorley/whatport/releases/download/v#{version}/WhatPort.zip"
   name "WhatPort"
